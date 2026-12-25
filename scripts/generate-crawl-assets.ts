@@ -107,9 +107,7 @@ function llms(): string {
     "- [Services](/services): Index of all 25 marketing, tech and business services.",
     "- [Packages](/packages): All retainers and builds with prices and comparison table.",
     "- [Portfolio](/portfolio): Selected websites, apps and brand work we have shipped.",
-    "- [Work with us](/work): Open roles at Pixcellor.",
     "- [Get started](/get-started): Start a project or book a call.",
-    "- [Build your own website](/byow): Self-serve AI website builder.",
     "- [Legal](/legal): Index of legal documents.",
   ];
 

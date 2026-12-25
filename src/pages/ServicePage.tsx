@@ -6,9 +6,7 @@ import Footer from "@/components/Footer";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import ServiceSalesView from "@/components/services/ServiceSalesView";
 import RelatedServices from "@/components/services/RelatedServices";
-import LetsTalkPrompt from "@/components/LetsTalkPrompt";
 import PackagesDialog from "@/components/PackagesDialog";
-import VisionGenerator from "@/components/VisionGenerator";
 import { getServiceBySlug } from "@/data/services";
 import { SERVICE_SEO } from "@/data/serviceSeo";
 import { OG_SERVICE_BY_SLUG, OG_SERVICES } from "@/data/ogImages";
@@ -112,10 +110,8 @@ export default function ServicePage() {
 
       <Footer />
 
-      {/* Mounted so CTAs work on this standalone route */}
-      <LetsTalkPrompt />
+      {/* Mounted so the pricing buttons work on this standalone route */}
       <PackagesDialog hidden />
-      <VisionGenerator hidden />
     </div>
   );
 }
