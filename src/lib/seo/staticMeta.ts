@@ -11,7 +11,6 @@ import { PACKAGE_DETAILS } from "@/data/packages";
 import { SERVICE_SEO } from "@/data/serviceSeo";
 import { LEGAL_DOCS_META, legalSeo } from "@/data/legalDocsMeta";
 import {
-  OG_DEFAULT,
   OG_GET_STARTED,
   OG_HOME,
   OG_LEGAL,
@@ -319,9 +318,7 @@ export const ROUTE_META: Record<string, RouteMeta> = (() => {
       packagesItemList,
     ),
     simple("/portfolio", PORTFOLIO_TITLE, PORTFOLIO_DESCRIPTION, OG_PORTFOLIO, "Portfolio"),
-    simple("/work", WORK_TITLE, WORK_DESCRIPTION, OG_DEFAULT, "Work"),
     simple("/get-started", GET_STARTED_TITLE, GET_STARTED_DESCRIPTION(), OG_GET_STARTED, "Get started"),
-    simple("/byow", BYOW_TITLE, BYOW_DESCRIPTION, OG_DEFAULT, "Build your own website"),
     legalMeta(),
     ...SERVICES.map((s) => serviceMeta(s.slug)),
     ...Object.values(PACKAGE_DETAILS).map((p) => packageMeta(p.slug)),

@@ -66,9 +66,7 @@ const STATIC_ROUTES: IndexableRoute[] = [
   { path: "/services", changefreq: "weekly", priority: "0.9" },
   { path: "/packages", changefreq: "weekly", priority: "0.9" },
   { path: "/portfolio", changefreq: "weekly", priority: "0.7" },
-  { path: "/work", changefreq: "weekly", priority: "0.7" },
   { path: "/get-started", changefreq: "monthly", priority: "0.7" },
-  { path: "/byow", changefreq: "monthly", priority: "0.7" },
   { path: "/legal", changefreq: "monthly", priority: "0.3" },
 ];
 
@@ -95,8 +93,7 @@ export const INDEXABLE_ROUTES: IndexableRoute[] = [
   ...STATIC_ROUTES.slice(0, 3),
   ...SERVICE_ROUTES,
   ...PACKAGE_ROUTES,
-  ...STATIC_ROUTES.slice(3, 7),
-  STATIC_ROUTES[7],
+  ...STATIC_ROUTES.slice(3),
   ...LEGAL_ROUTES,
 ];
 
