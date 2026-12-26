@@ -10,6 +10,7 @@ import { ImageAttachmentUploader } from "@/components/ImageAttachmentUploader";
 import HoneypotField from "@/components/HoneypotField";
 import { useAntiSpam } from "@/lib/anti-spam";
 import { ENQUIRY_FAILED, sendEnquiry, type EnquiryPromptDetail } from "@/lib/enquiries";
+import { PHONE_INTL, PHONE_TEL } from "@/lib/contact";
 
 type Mode = NonNullable<EnquiryPromptDetail["mode"]>;
 type Step = "name" | "company" | "email" | "phone" | "dream" | "colours" | "media" | "done";
@@ -218,11 +219,11 @@ const LetsTalkPrompt = () => {
             <p className="text-foreground text-base font-medium text-center">Thanks, {name.trim().split(" ")[0]}!</p>
             <p className="text-foreground/70 text-center text-xl">{thanks}</p>
             <a
-              href="tel:+441483912430"
+              href={PHONE_TEL}
               className="inline-flex h-10 w-full max-w-sm items-center justify-center gap-2 rounded-md border border-foreground/20 bg-foreground/5 px-4 text-sm font-semibold text-foreground transition hover:bg-foreground/10"
             >
               <Phone className="h-4 w-4" />
-              +44 1483 912430
+              {PHONE_INTL}
             </a>
           </motion.div>
         ) : (

@@ -38,6 +38,7 @@ import manpower from "@/assets/logos/manpower.svg";
 import randstad from "@/assets/logos/randstad.svg";
 import its from "@/assets/logos/its.svg";
 import bluearrow from "@/assets/logos/bluearrow.svg";
+import { PHONE, PHONE_TEL } from "@/lib/contact";
 
 const schema = z.object({
   name: z.string().trim().min(1, "Please enter your name").max(80),
@@ -346,7 +347,7 @@ const GetStarted = () => {
           >
             {/* Call now — gold accent */}
             <a
-              href="tel:01483219430"
+              href={PHONE_TEL}
               className="group mb-4 flex items-center justify-between gap-3 rounded-2xl border border-amber-300/40 bg-gradient-to-br from-amber-400/15 via-amber-300/10 to-yellow-200/10 px-4 py-3 backdrop-blur-xl shadow-[0_10px_40px_-15px_rgba(251,191,36,0.45)] transition-colors hover:border-amber-300/60 hover:bg-amber-400/20"
             >
               <span className="flex items-center gap-3">
@@ -355,7 +356,7 @@ const GetStarted = () => {
                 </span>
                 <span className="flex flex-col leading-tight">
                   <span className="text-[10px] uppercase tracking-[0.18em] text-amber-200/80">URGENT? CALL US 24/7 365</span>
-                  <span className="text-base font-semibold text-amber-50">01483 219430</span>
+                  <span className="text-base font-semibold text-amber-50">{PHONE}</span>
                 </span>
               </span>
               <ArrowRight className="h-4 w-4 text-amber-100/80 transition-transform group-hover:translate-x-0.5" />

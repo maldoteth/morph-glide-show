@@ -1,6 +1,7 @@
 import { Briefcase, Facebook, Linkedin, MessageSquare, Phone, ScrollText, ShoppingCart } from "lucide-react";
 import { Link } from "react-router-dom";
 import { openEnquiry } from "@/lib/enquiries";
+import { PHONE_TEL } from "@/lib/contact";
 
 const Footer = () => {
   const iconClass = "w-4 h-4 md:w-3.5 md:h-3.5";
@@ -19,7 +20,7 @@ const Footer = () => {
         </span>
         <div className="flex flex-1 items-center justify-between md:flex-none md:justify-center md:gap-x-4 ml-2 md:ml-0">
           <a
-            href="tel:+441483912430"
+            href={PHONE_TEL}
             aria-label="Call Pixcellor"
             className={itemClass}
           >
