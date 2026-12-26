@@ -3,6 +3,7 @@ import { Mail, Phone } from "lucide-react";
 import SeoHead from "@/components/SeoHead";
 import { Button } from "@/components/ui/button";
 import { openEnquiry } from "@/lib/enquiries";
+import { PHONE, PHONE_TEL } from "@/lib/contact";
 
 /** Shown where the customer portal, checkout and website builder used to be. */
 export default function Closed() {
@@ -28,7 +29,7 @@ export default function Closed() {
             <Mail className="h-4 w-4" /> Send a message
           </Button>
           <Button asChild variant="outline" className="h-12 gap-2 px-6 font-semibold">
-            <a href="tel:+441483912430"><Phone className="h-4 w-4" /> 01483 912430</a>
+            <a href={PHONE_TEL}><Phone className="h-4 w-4" /> {PHONE}</a>
           </Button>
         </div>
         <Link to="/" className="inline-block text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground">

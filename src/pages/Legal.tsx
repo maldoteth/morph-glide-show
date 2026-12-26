@@ -3,12 +3,12 @@ import { Link, useParams } from "react-router-dom";
 import SeoHead from "@/components/SeoHead";
 import { OG_LEGAL, OG_LEGAL_BY_SLUG } from "@/data/ogImages";
 import { legalSeo } from "@/data/legalDocsMeta";
+import { PHONE_INTL as PHONE } from "@/lib/contact";
 
 type Section = { id: string; heading: string; body: React.ReactNode };
 
 const COMPANY = "Pixcellor";
 const CONTACT = "hello@pixcellor.com";
-const PHONE = "+44 1483 912430";
 const EFFECTIVE = "5 May 2026";
 
 const TERMS: Section[] = [

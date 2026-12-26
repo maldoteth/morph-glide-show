@@ -13,6 +13,7 @@ import {
   DrawerHeader,
   DrawerTitle,
 } from "@/components/ui/drawer";
+import { PHONE_INTL, PHONE_TEL } from "@/lib/contact";
 
 interface Message {
   role: "user" | "assistant" | "admin";
@@ -914,7 +915,7 @@ export default function ChatBot({ isOpen, setIsOpen, hidden = false, showToggle 
                 className="flex justify-start"
               >
                 <a
-                  href="tel:+441483912430"
+                  href={PHONE_TEL}
                   className="flex items-center gap-2 rounded-sm px-3 py-2 text-xs font-semibold text-white transition hover:brightness-125"
                   style={{
                     background: "linear-gradient(135deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.1) 100%)",
@@ -922,7 +923,7 @@ export default function ChatBot({ isOpen, setIsOpen, hidden = false, showToggle 
                   }}
                 >
                   <Phone className="h-3.5 w-3.5" />
-                  Call us +44 1483 912430
+                  Call us {PHONE_INTL}
                 </a>
               </motion.div>
             )}

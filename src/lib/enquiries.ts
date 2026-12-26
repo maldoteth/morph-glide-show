@@ -2,13 +2,14 @@
 // team inbox and stores nothing. Its code is in workers/enquiries.
 
 import { getAffiliateRef } from "@/lib/affiliateRef";
+import { PHONE } from "@/lib/contact";
 
 const ENQUIRY_URL = "https://enquiries.riftn.com/";
 const MAX_TOTAL_BYTES = 6_000_000;
 const MAX_IMAGE_SIDE = 2000;
 
 export const MAX_ENQUIRY_FILES = 10;
-export const ENQUIRY_FAILED = "We couldn't send that. Please try again, or call us on 01483 912430.";
+export const ENQUIRY_FAILED = `We couldn't send that. Please try again, or call us on ${PHONE}.`;
 
 export type Enquiry = {
   kind: string;
